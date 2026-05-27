@@ -1,0 +1,171 @@
+/* Container with a modern background & perspective for 3D */
+.fednet-carousel-container {
+  width: 100%;
+  max-width: 1050px; /* Slightly smaller for partial side card visibility */
+  margin: 40px auto;
+  margin-top: 10px;
+  padding: 20px;
+  border: 1px solid #71716d;
+  border-radius: 10px;
+  
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  perspective: 1000px; /* For 3D effect */
+  box-shadow: 0 8px 20px rgba(239, 224, 61, 0.1);
+  
+}
+
+.fednet-carousel-logo {
+  width: 80px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.fednet-carousel-title {
+  font-size: 24px;
+  color: #3d3d3a;
+  margin-bottom: 25px;
+}
+
+/* Wrapper for the entire card area */
+.fednet-cards-wrapper {
+  position: relative;
+  width: 100%;
+  height: 400px; /* Adjust as needed */
+  overflow: hidden;
+  padding-bottom: 100px;
+}
+
+/* Arrows */
+.fednet-nav-arrow {
+  position: absolute;
+  top: 80%; /* Overlap side cards */
+  font-size: 32px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 2px solid #3d3d3a;
+  border-radius: 50%;
+  color: #3d3d3a;
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  z-index: 3;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.fednet-prev-arrow {
+  left: 5%; /* Over the left card */
+  transform: translateY(-50%);
+}
+
+.fednet-next-arrow {
+  right: 5%; /* Over the right card */
+  transform: translateY(-50%);
+}
+
+.fednet-nav-arrow:hover {
+  background: #3d3d3a;
+  color: #f9c70c;
+}
+
+.fednet-nav-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Container that holds the cards absolutely */
+.fednet-cards-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d; /* For 3D rotation */
+  margin-left: -180px;
+}
+.fednet-cards-container:hover{
+  border-color: #f9c70c;
+  
+}
+
+/* Individual card styling */
+.fednet-carousel-card {
+  width: 300px;
+  height: 350px;
+  background-color: #fff;
+  border: 0.5px solid #e1e170;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(210, 193, 95, 0.1);
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform-style: preserve-3d;
+  transform: translateX(-50%);
+  transition: transform 0.4s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  text-align: left;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Hover state: border color changes & box shadow intensifies */
+.fednet-carousel-card:hover {
+  border-color: #edd88b; /* Yellow border on hover */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15); /* Stronger shadow */
+  transform: translateX(-50%) scale(1.02); /* Slight scale for a pop effect */
+ 
+
+
+}
+
+
+.fednet-carousel-card h3 {
+  color: #3d3d3a;
+  margin-bottom: 10px;
+}
+
+.fednet-event-date {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+.fednet-event-description {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.fednet-learn-more-btn {
+  background-color: #3d3d3a;
+  color: #fff;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+  margin-top: auto; /* Push the button to the bottom */
+}
+
+.fednet-learn-more-btn:hover {
+  background-color: #f9c70c;
+  color: #3d3d3a;
+  transform: translateY(-2px);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .fednet-carousel-card {
+    width: 180px;
+    height: 260px;
+  }
+  .fednet-nav-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 24px;
+  }
+}
+
+.a{
+  color: #f9c70c;
+}

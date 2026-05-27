@@ -1,0 +1,70 @@
+/* Ensures full height and proper layout */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; /* Disables sideways scrolling */
+  width: 100vw; /* Ensures full width */
+}
+
+/* Main app container to maintain proper structure */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensures full height */
+}
+
+/* Main content gets pushed below Navbar and before Footer */
+.main-content {
+  flex-grow: 1;
+  padding: 80px 0px; /* Adjust padding based on Navbar height */
+  width: 100%;
+ 
+}
+
+/* Fixed Navbar at the top */
+
+
+/* Sticky Footer at the bottom */
+.footer {
+  background-color: #3d3d3a; /* Adjust as per your brand */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 100%;
+  margin-top: auto;
+}
+/* Prevent horizontal scrolling */
+
+
+
+/* Prevent individual components from causing overflow */
+* {
+  box-sizing: border-box; /* Prevents elements from overflowing */
+}
+.navbar {
+  position: fixed;
+  width: 180%;
+  top: 0;
+  background-color: #ededea; /* Adjust as per logo color */
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(224, 214, 94, 0.1);
+  margin-left: -20px;
+}
+/* Hide scrollbar for Chrome, Safari, and Edge */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+body {
+  scrollbar-width: none;
+}
+
+/* Hide scrollbar for IE & Edge */
+body {
+  -ms-overflow-style: none;
+}

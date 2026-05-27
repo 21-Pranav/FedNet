@@ -1,0 +1,468 @@
+/* Container & Typography */
+.fednet-container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  color: #334155;
+  padding: 24px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.fednet-header {
+  text-align: justify;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 20px;
+}
+
+.fednet-logo {
+  width: 80px;
+  margin-bottom: 16px;
+}
+
+.fednet-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.fednet-subtitle {
+  font-size: 1.125rem;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Top section: Description + Features side by side */
+.fednet-top-section {
+  display: flex;
+  gap: 48px;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 48px;
+}
+
+/* Description column */
+.fednet-description {
+  flex: 1.5;
+  font-size: 1.125rem;
+  line-height: 1.75;
+  font-weight: 500;
+  color: #334155;
+  text-align: justify;
+}
+
+.fednet-description p {
+  margin-bottom: 1.5rem;
+}
+
+/* Features column */
+.fednet-features {
+  flex: 1;
+  max-width: 400px;
+  text-align: justify;
+}
+
+.fednet-features h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #0f172a;
+  text-align: left;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.fednet-header {
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+
+.fednet-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap; /* Stack on small screens */
+}
+
+.fednet-header-text {
+  flex: 1;
+  min-width: 250px;
+}
+
+.fednet-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.fednet-subtitle {
+  font-size: 1.125rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.fednet-logo {
+  width: 100px;
+  height: auto;
+  flex-shrink: 0;
+  margin-right: 50px;
+}
+
+
+.feature-item {
+  cursor: pointer;
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 18px;
+  font-size: 1.125rem;
+  color: #475569;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.feature-item:hover,
+.feature-item.active {
+  color: #b45309; /* amber-700 */
+  font-weight: 600;
+}
+
+.feature-check {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #fbbf24; /* amber-400 */
+  font-weight: bold;
+  font-size: 1.25rem;
+  user-select: none;
+}
+
+/* Download section below */
+.fednet-download-section {
+  background-color: #fffbeb;
+  border-radius: 8px;
+  padding: 32px 24px;
+  box-shadow: 0 4px 10px rgb(251 191 36 / 0.3);
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: -50px;
+}
+
+.fednet-download-section h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #92400e;
+}
+
+.fednet-download-section p {
+  font-size: 1rem;
+  margin-bottom: 24px;
+  color: #78350f;
+}
+
+.download-button {
+  background-color: #53534faf;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 12px 40px;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-size: 1.125rem;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.download-button:hover,
+.download-button:focus {
+  background-color: #f9c70c;
+  color: #ffffff;
+}
+
+.small-text {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-top: 12px;
+}
+
+/* Footer */
+.fednet-footer {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  text-align: center;
+  padding: 16px 0;
+  border-top: 1px solid #cbd5e1;
+  width: 100%;
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 900px) {
+  .fednet-top-section {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .fednet-description,
+  .fednet-features {
+    max-width: 100%;
+  }
+}
+.fednet-download-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fefce8;
+  border-top: 1px solid #e5e7eb;
+}
+
+.fednet-download-section h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.fednet-download-section p {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.download-button {
+  padding: 14px 26px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #fbbf24;
+  color: #1e293b;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 18px;
+}
+
+.download-button:hover {
+  background-color: #f59e0b;
+}
+
+.download-link-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.download-link-text {
+  background-color: #f1f5f9;
+  color: #334155;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  max-width: 80%;
+  word-break: break-all;
+}
+
+.copy-link-button {
+  background-color: #e0e7ff;
+  color: #1e40af;
+  padding: 8px 16px;
+  border: none;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.copy-link-button:hover {
+  background-color: #c7d2fe;
+}
+
+.small-text {
+  font-size: 13px;
+  color: #64748b;
+}
+.download-platform-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.download-platform-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.os-info {
+  display: flex;
+  align-items: center;
+  flex: 1.5;
+  gap: 12px;
+  min-width: 250px;
+}
+
+.os-icon {
+  color: #444;
+}
+
+.os-label {
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+}
+
+.file-type {
+  font-size: 13px;
+  color: #666;
+}
+
+.os-download-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex: 2;
+  gap: 6px;
+  min-width: 250px;
+}
+
+.download-button {
+  background-color: #10b981;
+  color: white;
+  font-weight: 600;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.download-button:hover {
+  background-color: #059669;
+}
+
+.copy-link-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.download-link-text {
+  background-color: #f3f4f6;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: monospace;
+  color: #111827;
+}
+
+.copy-link-button {
+  background-color: #2563eb;
+  color: white;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.copy-link-button:hover {
+  background-color: #1d4ed8;
+}
+.share-section {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.share-link-button {
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.share-link-button:hover {
+  background-color: #1d4ed8;
+}
+.fednet-instructions-section {
+  margin: 3rem 2rem;
+  padding: 2rem;
+  background-color: #f8f9fb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.installation-block {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.installation-block h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.installation-block h4 {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.installation-block pre {
+  background: #f1f1f1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-family: monospace;
+  margin: 0.5rem 0;
+}
+
+.installation-block ol {
+  padding-left: 1.5rem;
+}
+
+.vc-download-link {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #0056d2;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  margin: 0.5rem 0;
+}
+
+.warning {
+  color: #a94442;
+  background-color: #f2dede;
+  border-left: 5px solid #a94442;
+  padding: 0.75rem;
+  border-radius: 6px;
+}

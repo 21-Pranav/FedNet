@@ -1,0 +1,122 @@
+.step-three-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Each row: label + input aligned left */
+.input-row {
+  display: flex;
+  flex-direction: column; /* Arrange in a column for label and input */
+  align-items: flex-start; /* Align both label and input to the left */
+  margin-bottom: 15px;
+  margin-right: 20px;
+  gap: 10px; /* Space between label and input */
+}
+
+/* Left-aligned labels with bullets */
+.input-row label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+  margin: 0;
+  position: relative;
+  padding-left: 20px; /* Space for the bullet */
+}
+
+/* Bullet points before labels */
+.input-row label::before {
+  content: "•"; /* Bullet character */
+  position: absolute;
+  left: 0; /* Align the bullet to the left */
+  top: 0;
+  color: #ff6f61; /* Bullet color */
+  font-size: 18px;
+}
+
+/* Inputs fill remaining space */
+.input-row select,
+.input-row input,
+.input-row textarea {
+  width: 100%; /* Full width of the container */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Notebook-style textarea */
+.input-row textarea {
+  height: 80px;
+  resize: none;
+  font-family: 'Courier New', monospace;
+  border-left: 3px solid #ffd700;
+  background-color: #fafafa;
+
+}
+option::placeholder{
+    font-family: monospace
+
+}
+input::placeholder{
+    font-family: monospace
+}
+textarea::placeholder{
+    font-family: monospace
+
+}
+
+
+/* Make the "Aim of the Model" input styled like the textarea */
+.aim-input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'Courier New', monospace;
+  border-left: 3px solid #ffd700;
+  background-color: #fafafa;
+  height: 80px;
+  resize: none;
+}
+/* Style the select element */
+.custom-select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fafafa;
+  }
+  
+  /* Style the placeholder option */
+  .custom-select option:disabled {
+    color: #7a7a7a; /* Placeholder text color */
+    font-style: italic;
+  }
+  
+  /* Change appearance of the placeholder when select is focused */
+  .custom-select:focus option:disabled {
+    color: #ffcc00; /* Change placeholder color on focus */
+  }
+  
+
+  .next-btn {
+    margin: 20px 10px;
+  }
+  
+  .prev-btn {
+    margin: 20px 10px;
+  }

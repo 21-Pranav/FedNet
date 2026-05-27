@@ -1,0 +1,65 @@
+.setup-instructions-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border: 2px solid #3d3d3a; /* Dark gray border */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  .setup-logo {
+    width: 100px; /* Adjust size as needed */
+    display: block;
+    margin: 0 auto 15px;
+  }
+  
+  .setup-title {
+    font-size: 24px;
+    color: #3d3d3a; /* Dark gray text */
+    margin-bottom: 10px;
+  }
+  
+  .setup-subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .setup-steps {
+    text-align: left;
+    margin: 0 auto 20px;
+    padding: 0 20px;
+    list-style-type: decimal;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .setup-steps li {
+    margin-bottom: 10px;
+  }
+  
+  .setup-steps strong {
+    color: #3d3d3a;
+  }
+  
+  .setup-thanks {
+    font-size: 18px;
+    font-weight: bold;
+    color: #3d3d3a;
+  }
+  
+  /* Optional: highlight "Fed" and "Net" differently */
+  .fed-text {
+    color: #3d3d3a; /* Dark gray */
+  }
+  
+  .net-text {
+    color: #f9c70c; /* Yellow */
+  }
+.str{
+    width: 100%;
+}  

@@ -1,0 +1,104 @@
+/* 
+  Brand Colors (adjust as desired):
+  - Yellow: #f9c70c
+  - Dark Gray: #333
+  - Light Gray: #f2f2f2
+  - White: #fff
+*/
+
+:root {
+    --fednet-yellow: #f9c70c;
+    --fednet-dark: #333;
+    --fednet-lightgray: #f2f2f2;
+    --fednet-white: #fff;
+    --transition-speed: 0.3s;
+  }
+  
+  /* Body Reset (Optional) */
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--fednet-lightgray);
+    font-family: "Arial", sans-serif;
+  }
+  
+  /* Wizard Container */
+  .wizard-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: var(--fednet-white);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  
+  /* Header with Logo */
+  .wizard-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--fednet-dark);
+    color: var(--fednet-white);
+    padding: 20px;
+  }
+  
+  .wizard-logo {
+    height: 51px;
+    width: auto;
+    margin-left: 30px;
+  }
+  
+  /* Steps Indicator */
+  .steps-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 20px auto;
+    max-width: 400px;
+  }
+  
+  .step-circle {
+    background-color: var(--fednet-lightgray);
+    color: var(--fednet-dark);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    transition: all var(--transition-speed) ease;
+    position: relative;
+  }
+  
+  .step-circle.active-step {
+    background-color: var(--fednet-yellow);
+    color: var(--fednet-dark);
+  }
+  
+  .step-line {
+    flex: 1;
+    height: 2px;
+    background-color: var(--fednet-dark);
+    margin: 0 5px;
+  }
+  
+  /* Step Container (Animated Fade-In) */
+  /* .step-container {
+    padding: 20px;
+    animation: fadeIn var(--transition-speed) ease-in-out;
+  } */
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+ 
+  

@@ -1,0 +1,96 @@
+.fednet-container {
+  background-color: var(--fednet-gray-light);
+  min-height: 80vh;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -55px;
+}
+
+.fednet-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 850px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.fednet-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.fednet-logo {
+  width: 80px;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+
+
+.fednet-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.fednet-download-btn {
+  background-color: var(--fednet-yellow);
+  border: none;
+  color: #222;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto 30px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fednet-download-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.fednet-terminal {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fednet-terminal-header {
+  background-color: #2d2d2d;
+  color: var(--fednet-yellow);
+  padding: 10px 16px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #444;
+}
+.fednet-title {
+
+  font-weight: 800;
+  margin: 16px 0;
+  text-align: center;
+  margin-top: -20px;
+}
+
+.fednet-title-yellow {
+  
+  color: #4b5563 ;/* Tailwind yellow-400 */
+   margin-top: 2px;
+}
+
+.fednet-title-gray {
+  color: #facc15; /* Tailwind gray-700 */
+   margin-top: 2px;
+}
+
+.fednet-title-sub {
+  color: #374151; /* Tailwind gray-800 */
+  margin-left: 8px;
+   margin-top: -20px;
+}
